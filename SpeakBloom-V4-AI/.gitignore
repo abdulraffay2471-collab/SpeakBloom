@@ -1,0 +1,6 @@
+.venv/
+.models/
+.ai-setup.json
+ollama-local.log
+__pycache__/
+*.pyc
